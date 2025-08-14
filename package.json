@@ -1,0 +1,21 @@
+{
+  "name": "day-aggregator-solution",
+  "version": "1.0.0",
+  "description": "Aggregates dictionary values by day of the week with missing day interpolation",
+  "main": "assignment.js",
+  "scripts": {
+    "test": "node assignment.js",
+    "start": "node assignment.js"
+  },
+  "keywords": [
+    "javascript",
+    "date-processing",
+    "data-aggregation",
+    "algorithm"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
